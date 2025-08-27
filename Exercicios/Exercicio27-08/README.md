@@ -1,6 +1,6 @@
 # Exercícios de Manipulação de Arquivos em Python
 
-Este repositório contém uma série de questões que envolvem a manipulação de arquivos em Python. Cada função resolve um problema específico, como ler, escrever e processar arquivos de texto de maneiras diferentes. 
+Esta atividade avaliativa contém uma série de questões que envolvem a manipulação de arquivos em Python. Cada função resolve um problema específico, como ler, escrever e processar arquivos de texto de maneiras diferentes. 
 
 ## Requisitos
 
